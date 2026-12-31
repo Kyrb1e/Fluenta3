@@ -1,0 +1,16 @@
+Fluenta 0.1.163
+
+Coba cepat: ekstrak semua, lalu buka index.html.
+
+Pasang sebagai aplikasi (PWA) dan pakai offline:
+1. Di folder fluenta: python -m http.server 8000
+2. Buka http://localhost:8000
+3. Menu Data, bagian Pasang aplikasi.
+Di HP, berkas perlu dihosting lewat https.
+
+Cadangan: menu Data, Ekspor JSON. Progres tersimpan per browser dan per alamat.
+
+Untuk pengembang:
+- Setiap perubahan berkas wajib menaikkan nomor versi C di sw.js.
+- Jalankan: node tools/cek_materi.js, cek_konten.js, cek_ujian.js, cek_rilis.js, lalu python3 tools/cek_regresi.py
+

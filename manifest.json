@@ -1,0 +1,17 @@
+{
+  "name": "Fluenta",
+  "short_name": "Fluenta",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#1c1f2b",
+  "theme_color": "#1c1f2b",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "id": "index.html",
+  "scope": "./",
+  "lang": "id",
+  "description": "Belajar bahasa Inggris, Jerman, dan Arab secara offline."
+}
